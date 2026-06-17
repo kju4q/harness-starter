@@ -7,9 +7,8 @@ What I'm working on this week.
 - fixed the repo links
 
 ## In progress
-- filming "how to build your harness"
-- drafting the starter kit to share
+- drafting the starter kit so it works across Claude and AGENTS-style tools
 
 ## Pending
-- part 3 outro promises a starter kit (this folder)
+- add more real domain examples once the starter kit lands
 - newsletter still not launched
